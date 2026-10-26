@@ -2,7 +2,7 @@
     "redirects": [
       {
         "source": "/en/landing",
-        "destination": "/en",
+        "destination": "/en/",
         "permanent": true
       }
     ],
@@ -21,4 +21,3 @@
       }
     ]
   }
-  

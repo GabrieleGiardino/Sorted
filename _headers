@@ -1,0 +1,14 @@
+# Let crawlers read confirmation pages so they can process noindex.
+/thanks
+  X-Robots-Tag: noindex, follow
+/thanks.html
+  X-Robots-Tag: noindex, follow
+/checkout-success
+  X-Robots-Tag: noindex, follow
+/checkout-success.html
+  X-Robots-Tag: noindex, follow
+
+/robots.txt
+  Content-Type: text/plain; charset=utf-8
+/sitemap.xml
+  Content-Type: application/xml; charset=utf-8

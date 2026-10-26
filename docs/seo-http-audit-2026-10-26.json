@@ -1,0 +1,699 @@
+{
+  "checked_at": "2026-10-26T15:33:24.697033+00:00",
+  "local": {
+    "pages": 24,
+    "indexable": 22,
+    "errors": []
+  },
+  "http": [
+    {
+      "url": "http://sortedbros.com/",
+      "chain": [
+        {
+          "status": 301,
+          "location": "https://sortedbros.com/",
+          "x_robots_tag": null
+        },
+        {
+          "status": 200,
+          "location": null,
+          "x_robots_tag": null
+        }
+      ],
+      "final_url": "https://sortedbros.com/",
+      "canonical": [
+        "https://sortedbros.com/"
+      ],
+      "meta_robots": [],
+      "error": null
+    },
+    {
+      "url": "http://www.sortedbros.com/",
+      "chain": [
+        {
+          "status": 301,
+          "location": "https://www.sortedbros.com/",
+          "x_robots_tag": null
+        },
+        {
+          "status": 301,
+          "location": "https://sortedbros.com/",
+          "x_robots_tag": null
+        },
+        {
+          "status": 200,
+          "location": null,
+          "x_robots_tag": null
+        }
+      ],
+      "final_url": "https://sortedbros.com/",
+      "canonical": [
+        "https://sortedbros.com/"
+      ],
+      "meta_robots": [],
+      "error": null
+    },
+    {
+      "url": "https://sortedbros.com/",
+      "chain": [
+        {
+          "status": 200,
+          "location": null,
+          "x_robots_tag": null
+        }
+      ],
+      "final_url": "https://sortedbros.com/",
+      "canonical": [
+        "https://sortedbros.com/"
+      ],
+      "meta_robots": [],
+      "error": null
+    },
+    {
+      "url": "https://sortedbros.com/blog/",
+      "chain": [
+        {
+          "status": 200,
+          "location": null,
+          "x_robots_tag": null
+        }
+      ],
+      "final_url": "https://sortedbros.com/blog/",
+      "canonical": [
+        "https://sortedbros.com/blog/"
+      ],
+      "meta_robots": [],
+      "error": null
+    },
+    {
+      "url": "https://sortedbros.com/blog/index.html",
+      "chain": [
+        {
+          "status": 200,
+          "location": null,
+          "x_robots_tag": null
+        }
+      ],
+      "final_url": "https://sortedbros.com/blog/index.html",
+      "canonical": [
+        "https://sortedbros.com/blog/"
+      ],
+      "meta_robots": [],
+      "error": null
+    },
+    {
+      "url": "https://sortedbros.com/blog/migliori-soluzioni-sito-web-parma/",
+      "chain": [
+        {
+          "status": 200,
+          "location": null,
+          "x_robots_tag": null
+        }
+      ],
+      "final_url": "https://sortedbros.com/blog/migliori-soluzioni-sito-web-parma/",
+      "canonical": [
+        "https://sortedbros.com/blog/migliori-soluzioni-sito-web-parma/"
+      ],
+      "meta_robots": [],
+      "error": null
+    },
+    {
+      "url": "https://sortedbros.com/blog/quanto-costa-ecommerce-parma/",
+      "chain": [
+        {
+          "status": 200,
+          "location": null,
+          "x_robots_tag": null
+        }
+      ],
+      "final_url": "https://sortedbros.com/blog/quanto-costa-ecommerce-parma/",
+      "canonical": [
+        "https://sortedbros.com/blog/quanto-costa-ecommerce-parma/"
+      ],
+      "meta_robots": [],
+      "error": null
+    },
+    {
+      "url": "https://sortedbros.com/blog/quanto-costa-un-sito-web-a-parma/",
+      "chain": [
+        {
+          "status": 200,
+          "location": null,
+          "x_robots_tag": null
+        }
+      ],
+      "final_url": "https://sortedbros.com/blog/quanto-costa-un-sito-web-a-parma/",
+      "canonical": [
+        "https://sortedbros.com/blog/quanto-costa-un-sito-web-a-parma/"
+      ],
+      "meta_robots": [],
+      "error": null
+    },
+    {
+      "url": "https://sortedbros.com/blog/sito-web-attivita-locale-parma/",
+      "chain": [
+        {
+          "status": 200,
+          "location": null,
+          "x_robots_tag": null
+        }
+      ],
+      "final_url": "https://sortedbros.com/blog/sito-web-attivita-locale-parma/",
+      "canonical": [
+        "https://sortedbros.com/blog/sito-web-attivita-locale-parma/"
+      ],
+      "meta_robots": [],
+      "error": null
+    },
+    {
+      "url": "https://sortedbros.com/casi-studio/",
+      "chain": [
+        {
+          "status": 200,
+          "location": null,
+          "x_robots_tag": null
+        }
+      ],
+      "final_url": "https://sortedbros.com/casi-studio/",
+      "canonical": [
+        "https://sortedbros.com/casi-studio/"
+      ],
+      "meta_robots": [],
+      "error": null
+    },
+    {
+      "url": "https://sortedbros.com/casi-studio/camilla-beauty-boutique/",
+      "chain": [
+        {
+          "status": 200,
+          "location": null,
+          "x_robots_tag": null
+        }
+      ],
+      "final_url": "https://sortedbros.com/casi-studio/camilla-beauty-boutique/",
+      "canonical": [
+        "https://sortedbros.com/casi-studio/camilla-beauty-boutique/"
+      ],
+      "meta_robots": [],
+      "error": null
+    },
+    {
+      "url": "https://sortedbros.com/casi-studio/mork-tattoo-studio/",
+      "chain": [
+        {
+          "status": 404,
+          "location": null,
+          "x_robots_tag": null
+        }
+      ],
+      "final_url": "https://sortedbros.com/casi-studio/mork-tattoo-studio/",
+      "canonical": [],
+      "meta_robots": [],
+      "error": null
+    },
+    {
+      "url": "https://sortedbros.com/casi-studio/non-solo-gomme/",
+      "chain": [
+        {
+          "status": 200,
+          "location": null,
+          "x_robots_tag": null
+        }
+      ],
+      "final_url": "https://sortedbros.com/casi-studio/non-solo-gomme/",
+      "canonical": [
+        "https://sortedbros.com/casi-studio/non-solo-gomme/"
+      ],
+      "meta_robots": [],
+      "error": null
+    },
+    {
+      "url": "https://sortedbros.com/casi-studio/pasquale-cena/",
+      "chain": [
+        {
+          "status": 200,
+          "location": null,
+          "x_robots_tag": null
+        }
+      ],
+      "final_url": "https://sortedbros.com/casi-studio/pasquale-cena/",
+      "canonical": [
+        "https://sortedbros.com/casi-studio/pasquale-cena/"
+      ],
+      "meta_robots": [],
+      "error": null
+    },
+    {
+      "url": "https://sortedbros.com/casi-studio/qbeauty/",
+      "chain": [
+        {
+          "status": 200,
+          "location": null,
+          "x_robots_tag": null
+        }
+      ],
+      "final_url": "https://sortedbros.com/casi-studio/qbeauty/",
+      "canonical": [
+        "https://sortedbros.com/casi-studio/qbeauty/"
+      ],
+      "meta_robots": [],
+      "error": null
+    },
+    {
+      "url": "https://sortedbros.com/checkout-success.html",
+      "chain": [
+        {
+          "status": 200,
+          "location": null,
+          "x_robots_tag": null
+        }
+      ],
+      "final_url": "https://sortedbros.com/checkout-success.html",
+      "canonical": [],
+      "meta_robots": [
+        "noindex"
+      ],
+      "error": null
+    },
+    {
+      "url": "https://sortedbros.com/contenuti-web-parma/",
+      "chain": [
+        {
+          "status": 200,
+          "location": null,
+          "x_robots_tag": null
+        }
+      ],
+      "final_url": "https://sortedbros.com/contenuti-web-parma/",
+      "canonical": [
+        "https://sortedbros.com/contenuti-web-parma/"
+      ],
+      "meta_robots": [],
+      "error": null
+    },
+    {
+      "url": "https://sortedbros.com/ecommerce-parma/",
+      "chain": [
+        {
+          "status": 200,
+          "location": null,
+          "x_robots_tag": null
+        }
+      ],
+      "final_url": "https://sortedbros.com/ecommerce-parma/",
+      "canonical": [
+        "https://sortedbros.com/ecommerce-parma/"
+      ],
+      "meta_robots": [],
+      "error": null
+    },
+    {
+      "url": "https://sortedbros.com/en",
+      "chain": [
+        {
+          "status": 301,
+          "location": "/en/",
+          "x_robots_tag": null
+        },
+        {
+          "status": 200,
+          "location": null,
+          "x_robots_tag": null
+        }
+      ],
+      "final_url": "https://sortedbros.com/en/",
+      "canonical": [
+        "https://sortedbros.com/en/"
+      ],
+      "meta_robots": [],
+      "error": null
+    },
+    {
+      "url": "https://sortedbros.com/en/",
+      "chain": [
+        {
+          "status": 200,
+          "location": null,
+          "x_robots_tag": null
+        }
+      ],
+      "final_url": "https://sortedbros.com/en/",
+      "canonical": [
+        "https://sortedbros.com/en/"
+      ],
+      "meta_robots": [],
+      "error": null
+    },
+    {
+      "url": "https://sortedbros.com/en/landing",
+      "chain": [
+        {
+          "status": 301,
+          "location": "/en",
+          "x_robots_tag": null
+        },
+        {
+          "status": 301,
+          "location": "/en/",
+          "x_robots_tag": null
+        },
+        {
+          "status": 200,
+          "location": null,
+          "x_robots_tag": null
+        }
+      ],
+      "final_url": "https://sortedbros.com/en/",
+      "canonical": [
+        "https://sortedbros.com/en/"
+      ],
+      "meta_robots": [],
+      "error": null
+    },
+    {
+      "url": "https://sortedbros.com/en/landing/",
+      "chain": [
+        {
+          "status": 301,
+          "location": "/en",
+          "x_robots_tag": null
+        },
+        {
+          "status": 301,
+          "location": "/en/",
+          "x_robots_tag": null
+        },
+        {
+          "status": 200,
+          "location": null,
+          "x_robots_tag": null
+        }
+      ],
+      "final_url": "https://sortedbros.com/en/",
+      "canonical": [
+        "https://sortedbros.com/en/"
+      ],
+      "meta_robots": [],
+      "error": null
+    },
+    {
+      "url": "https://sortedbros.com/index.html",
+      "chain": [
+        {
+          "status": 200,
+          "location": null,
+          "x_robots_tag": null
+        }
+      ],
+      "final_url": "https://sortedbros.com/index.html",
+      "canonical": [
+        "https://sortedbros.com/"
+      ],
+      "meta_robots": [],
+      "error": null
+    },
+    {
+      "url": "https://sortedbros.com/landing",
+      "chain": [
+        {
+          "status": 301,
+          "location": "/landing/",
+          "x_robots_tag": null
+        },
+        {
+          "status": 200,
+          "location": null,
+          "x_robots_tag": null
+        }
+      ],
+      "final_url": "https://sortedbros.com/landing/",
+      "canonical": [
+        "https://sortedbros.com/landing/"
+      ],
+      "meta_robots": [],
+      "error": null
+    },
+    {
+      "url": "https://sortedbros.com/landing/",
+      "chain": [
+        {
+          "status": 200,
+          "location": null,
+          "x_robots_tag": null
+        }
+      ],
+      "final_url": "https://sortedbros.com/landing/",
+      "canonical": [
+        "https://sortedbros.com/landing/"
+      ],
+      "meta_robots": [],
+      "error": null
+    },
+    {
+      "url": "https://sortedbros.com/not-a-page-seo-audit",
+      "chain": [
+        {
+          "status": 404,
+          "location": null,
+          "x_robots_tag": null
+        }
+      ],
+      "final_url": "https://sortedbros.com/not-a-page-seo-audit",
+      "canonical": [],
+      "meta_robots": [],
+      "error": null
+    },
+    {
+      "url": "https://sortedbros.com/preventivo-sito-internet-parma/",
+      "chain": [
+        {
+          "status": 200,
+          "location": null,
+          "x_robots_tag": null
+        }
+      ],
+      "final_url": "https://sortedbros.com/preventivo-sito-internet-parma/",
+      "canonical": [
+        "https://sortedbros.com/preventivo-sito-internet-parma/"
+      ],
+      "meta_robots": [],
+      "error": null
+    },
+    {
+      "url": "https://sortedbros.com/privacy",
+      "chain": [
+        {
+          "status": 200,
+          "location": null,
+          "x_robots_tag": null
+        }
+      ],
+      "final_url": "https://sortedbros.com/privacy",
+      "canonical": [],
+      "meta_robots": [],
+      "error": null
+    },
+    {
+      "url": "https://sortedbros.com/privacy.html",
+      "chain": [
+        {
+          "status": 200,
+          "location": null,
+          "x_robots_tag": null
+        }
+      ],
+      "final_url": "https://sortedbros.com/privacy.html",
+      "canonical": [],
+      "meta_robots": [],
+      "error": null
+    },
+    {
+      "url": "https://sortedbros.com/robots.txt",
+      "chain": [
+        {
+          "status": 200,
+          "location": null,
+          "x_robots_tag": null
+        }
+      ],
+      "final_url": "https://sortedbros.com/robots.txt",
+      "robots_txt": "User-agent: *\nAllow: /\nSitemap: https://sortedbros.com/sitemap.xml\n",
+      "canonical": [],
+      "meta_robots": [],
+      "error": null
+    },
+    {
+      "url": "https://sortedbros.com/shop/",
+      "chain": [
+        {
+          "status": 200,
+          "location": null,
+          "x_robots_tag": null
+        }
+      ],
+      "final_url": "https://sortedbros.com/shop/",
+      "canonical": [
+        "https://sortedbros.com/shop/"
+      ],
+      "meta_robots": [],
+      "error": null
+    },
+    {
+      "url": "https://sortedbros.com/shop/altri-servizi/",
+      "chain": [
+        {
+          "status": 200,
+          "location": null,
+          "x_robots_tag": null
+        }
+      ],
+      "final_url": "https://sortedbros.com/shop/altri-servizi/",
+      "canonical": [
+        "https://sortedbros.com/shop/altri-servizi/"
+      ],
+      "meta_robots": [],
+      "error": null
+    },
+    {
+      "url": "https://sortedbros.com/shop/index.html",
+      "chain": [
+        {
+          "status": 200,
+          "location": null,
+          "x_robots_tag": null
+        }
+      ],
+      "final_url": "https://sortedbros.com/shop/index.html",
+      "canonical": [
+        "https://sortedbros.com/shop/"
+      ],
+      "meta_robots": [],
+      "error": null
+    },
+    {
+      "url": "https://sortedbros.com/sitemap.xml",
+      "chain": [
+        {
+          "status": 200,
+          "location": null,
+          "x_robots_tag": null
+        }
+      ],
+      "final_url": "https://sortedbros.com/sitemap.xml",
+      "sitemap_urls": [
+        "https://sortedbros.com/",
+        "https://sortedbros.com/web-agency-parma/",
+        "https://sortedbros.com/preventivo-sito-internet-parma/",
+        "https://sortedbros.com/sito-business-parma/",
+        "https://sortedbros.com/ecommerce-parma/",
+        "https://sortedbros.com/contenuti-web-parma/",
+        "https://sortedbros.com/shop/",
+        "https://sortedbros.com/casi-studio/",
+        "https://sortedbros.com/casi-studio/non-solo-gomme/",
+        "https://sortedbros.com/casi-studio/pasquale-cena/",
+        "https://sortedbros.com/casi-studio/qbeauty/",
+        "https://sortedbros.com/casi-studio/camilla-beauty-boutique/",
+        "https://sortedbros.com/blog/",
+        "https://sortedbros.com/blog/quanto-costa-un-sito-web-a-parma/",
+        "https://sortedbros.com/blog/migliori-soluzioni-sito-web-parma/",
+        "https://sortedbros.com/blog/quanto-costa-ecommerce-parma/",
+        "https://sortedbros.com/blog/sito-web-attivita-locale-parma/",
+        "https://sortedbros.com/landing/",
+        "https://sortedbros.com/en"
+      ],
+      "canonical": [],
+      "meta_robots": [],
+      "error": null
+    },
+    {
+      "url": "https://sortedbros.com/sito-business-parma/",
+      "chain": [
+        {
+          "status": 200,
+          "location": null,
+          "x_robots_tag": null
+        }
+      ],
+      "final_url": "https://sortedbros.com/sito-business-parma/",
+      "canonical": [
+        "https://sortedbros.com/sito-business-parma/"
+      ],
+      "meta_robots": [],
+      "error": null
+    },
+    {
+      "url": "https://sortedbros.com/thanks.html",
+      "chain": [
+        {
+          "status": 200,
+          "location": null,
+          "x_robots_tag": null
+        }
+      ],
+      "final_url": "https://sortedbros.com/thanks.html",
+      "canonical": [],
+      "meta_robots": [],
+      "error": null
+    },
+    {
+      "url": "https://sortedbros.com/web-agency-parma/",
+      "chain": [
+        {
+          "status": 200,
+          "location": null,
+          "x_robots_tag": null
+        }
+      ],
+      "final_url": "https://sortedbros.com/web-agency-parma/",
+      "canonical": [
+        "https://sortedbros.com/web-agency-parma/"
+      ],
+      "meta_robots": [],
+      "error": null
+    },
+    {
+      "url": "https://sortedbros.netlify.app/shop/",
+      "chain": [
+        {
+          "status": 200,
+          "location": null,
+          "x_robots_tag": null
+        }
+      ],
+      "final_url": "https://sortedbros.netlify.app/shop/",
+      "canonical": [
+        "https://sortedbros.com/shop/"
+      ],
+      "meta_robots": [],
+      "error": null
+    },
+    {
+      "url": "https://www.sortedbros.com/",
+      "chain": [
+        {
+          "status": 301,
+          "location": "https://sortedbros.com/",
+          "x_robots_tag": null
+        },
+        {
+          "status": 200,
+          "location": null,
+          "x_robots_tag": null
+        }
+      ],
+      "final_url": "https://sortedbros.com/",
+      "canonical": [
+        "https://sortedbros.com/"
+      ],
+      "meta_robots": [],
+      "error": null
+    }
+  ],
+  "live_issues": [
+    "Live sitemap differs: missing=['https://sortedbros.com/casi-studio/mork-tattoo-studio/', 'https://sortedbros.com/en/', 'https://sortedbros.com/privacy.html', 'https://sortedbros.com/shop/altri-servizi/'], extra=['https://sortedbros.com/en']",
+    "https://sortedbros.com/casi-studio/mork-tattoo-studio/: canonical URL does not return a direct 200",
+    "https://sortedbros.com/casi-studio/mork-tattoo-studio/: live canonical mismatch []",
+    "https://sortedbros.com/privacy.html: live canonical mismatch []",
+    "https://sortedbros.com/thanks.html: confirmation page is indexable on live"
+  ]
+}
